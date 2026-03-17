@@ -1,0 +1,5 @@
+{
+  "jira_project_keys": ["DPDE", "DATAG", "FASTDATA", "DIPO"],
+  "updated_within_hours": 24,
+  "comment": "Adjust jira_project_keys if your board project keys differ (e.g. 'FAST DATA' as key)"
+}
